@@ -74,7 +74,7 @@
     
     
     
-    <PackageReference Include="Northwoods.GoDiagram.WinForms" Version="11.0.0-rc1" />
+    <PackageReference Include="Northwoods.GoDiagram.WinForms" Version="11.0.0" />
   </ItemGroup>
 
   <ItemGroup>
